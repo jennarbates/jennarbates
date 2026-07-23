@@ -1,3 +1,4 @@
+![](https://github.com/jennarbates/jennarbates/blob/main/Banner.png)
 # Hi 👋, I'm Jenna
 
 Working on 3D reconstruction and modeling for archaeology, plus small automation tools for myself.
