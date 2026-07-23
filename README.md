@@ -1,13 +1,9 @@
-![](https://github.com/jennarbates/jennarbates/blob/main/Banner.png)
+# Hi 👋, I'm Jenna
 
-<h1 align="center">Hi 👋, I'm Jenna</h1>
-<h3 align="center">A Computer Science Undergraduate student</h3>
+Working on 3D reconstruction and modeling for archaeology, plus small automation tools for myself.
 
-- 🔭 I’m currently working on [Object Oriented Concepts](https://github.com/jennarbates/Learning-Java-and-Object-Oriented-Programming)
+- 🏺 Building a pipeline that turns hand-drawn trench sketches into 3D models for an excavation in Tuscany, using photogrammetry on the scans
+- 🤖 A daily workbook generator that adapts to the day and what I'm working toward, instead of printing a static list
+- 🌱 Currently learning GemPy, PyVista, Blender, and MLX
 
-- 🌱 I’m currently learning [React](https://github.com/jennarbates/LearningReact)
-
-- 💬 Ask me about **Where to start with Computer Science and Software Engineering!**
-
-- 📫 How to reach me: Message me on [LinkedIn](https://linkedin.com/in/jennarbates)
-
+📫 [LinkedIn](https://linkedin.com/in/jennarbates)
