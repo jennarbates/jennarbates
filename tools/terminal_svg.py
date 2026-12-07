@@ -29,26 +29,26 @@ PADDING = 28
 COLUMNS = 92
 TEXT_COLUMNS = 84  # Where the note wraps; shorter than the window, for reading.
 
-# The note, as paragraphs of (text, color, bold) runs. Highlighted runs are the facts worth spotting.
+# The note, one string per paragraph. Text between *asterisks* is highlighted in yellow.
 NOTE = [
-    [("hi, i'm Jenna!", YELLOW, True)],
-    [("right now i'm really into managing a bunch of layers of AI agents. i have one chat that keeps track "
-      "of all my other chats, i use Claude for the stuff that actually needs a big model, and everything "
-      "else goes to small local models that i own and tune myself. sometimes i have Claude act as an "
-      "orchestrator for all of my local models. i'm a pretty firm believer that people should have a bunch "
-      "of small models that are really good at their one thing, instead of relying on one company's giant "
-      "model to be okay at everything. it's way cheaper too!", FOREGROUND, False)],
-    [("i'm a very strong believer in the interdisciplinary applications of computer science. i think it's "
-      "super important to get people from many different academic and life backgrounds to participate in "
-      "tech and give their input and put in their creativity. at the makerspace i work at, i try really "
-      "hard to have a bunch of multidisciplinary workshops and talks and have people get involved in tech "
-      "from many different majors and colleges. i believe that as a makerspace we shouldn't try to compete "
-      "with the tech focused universities that spend billions and billions of dollars on their makerspaces "
-      "because we just don't have that ability, but that we should be focusing on the fact that we are a "
-      "really good public school that has a lot of really good programs in all kinds of fields. i want to "
-      "hone in on that and really use it to our advantage.", FOREGROUND, False)],
-    [("and honestly, if you're scared about AI and the job market, the market is way bigger than the "
-      "standard tech stuff. think outside it.", FOREGROUND, False)],
+    "*hi, i'm Jenna!*",
+    "right now i'm really into managing a bunch of *layers of AI agents*. i have one chat that keeps track "
+    "of all my other chats, i use Claude for the stuff that actually needs a big model, and everything "
+    "else goes to *small local models that i own and tune myself*. sometimes i have Claude act as an "
+    "orchestrator for all of my local models. i'm a pretty firm believer that people should have a bunch "
+    "of *small models that are really good at their one thing*, instead of relying on one company's giant "
+    "model to be okay at everything. it's way cheaper too!",
+    "the *interdisciplinary side of computer science* is a big deal to me. i think it's "
+    "super important to get people from many different academic and life backgrounds to participate in "
+    "tech and give their input and put in their creativity. at the *makerspace* i work at, i try really "
+    "hard to have a bunch of *multidisciplinary workshops and talks* and have people get involved in tech "
+    "from many different majors and colleges. i believe that as a makerspace we shouldn't try to compete "
+    "with the tech focused universities that spend billions and billions of dollars on their makerspaces "
+    "because we just don't have that ability, but that we should be focusing on the fact that we are a "
+    "really good public school that has a lot of really good programs in all kinds of fields. i want to "
+    "hone in on that and really use it to our advantage.",
+    "if you're scared about AI and the job market, remember, the market is *way bigger than the "
+    "standard tech stuff*.",
 ]
 
 PROJECTS = [
@@ -77,15 +77,21 @@ def prompt(directory: str, branch: Optional[str], command: str) -> List[List[Seg
     return [[(0, "┌───────────────────", GRAY, True)], middle, last]
 
 
-def wrapped(paragraph: List[Tuple[str, str, bool]]) -> List[List[Segment]]:
-    """Word-wrap a paragraph of colored runs at TEXT_COLUMNS, keeping each word's color."""
-    words = [(word, color, bold) for text, color, bold in paragraph for word in text.split(" ") if word]
+def wrapped(paragraph: str) -> List[List[Segment]]:
+    """Word-wrap a paragraph at TEXT_COLUMNS, keeping each word's color: yellow and bold between
+    *asterisks*, the normal text color elsewhere."""
+    parts = paragraph.split("*")
+    assert len(parts) % 2 == 1, f"Unpaired * in: {paragraph}"
+    # Splitting on * puts the highlighted parts at the odd indexes.
+    runs = [(text, YELLOW, True) if index % 2 else (text, FOREGROUND, False) for index, text in enumerate(parts)]
+    words = [(word, color, bold) for text, color, bold in runs for word in text.split(" ") if word]
     lines: List[List[Segment]] = [[]]
     column = 0
     for word, color, bold in words:
         # Punctuation glued to a highlighted word (like the "." after a run) needs no space before it.
         gap = 0 if column == 0 or word[0] in ".,;:" else 1
-        if column + gap + len(word) > TEXT_COLUMNS:
+        # Punctuation glued to the word before stays on its line; the window has room past TEXT_COLUMNS.
+        if gap and column + gap + len(word) > TEXT_COLUMNS:
             lines.append([])
             column, gap = 0, 0
         lines[-1].append((column + gap, word, color, bold))

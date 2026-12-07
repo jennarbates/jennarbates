@@ -78,10 +78,11 @@ text.bold{stroke-width:.9px}
 <text x="387.10" y="196.75" fill="#ebdbb2" stroke="#ebdbb2">a</text>
 <text x="407.62" y="196.75" fill="#ebdbb2" stroke="#ebdbb2">bunch</text>
 <text x="469.18" y="196.75" fill="#ebdbb2" stroke="#ebdbb2">of</text>
-<text x="499.96" y="196.75" fill="#ebdbb2" stroke="#ebdbb2">layers</text>
-<text x="571.78" y="196.75" fill="#ebdbb2" stroke="#ebdbb2">of</text>
-<text x="602.56" y="196.75" fill="#ebdbb2" stroke="#ebdbb2">AI</text>
-<text x="633.34" y="196.75" fill="#ebdbb2" stroke="#ebdbb2">agents.</text>
+<text x="499.96" y="196.75" fill="#fabd2f" stroke="#fabd2f" class="bold">layers</text>
+<text x="571.78" y="196.75" fill="#fabd2f" stroke="#fabd2f" class="bold">of</text>
+<text x="602.56" y="196.75" fill="#fabd2f" stroke="#fabd2f" class="bold">AI</text>
+<text x="633.34" y="196.75" fill="#fabd2f" stroke="#fabd2f" class="bold">agents</text>
+<text x="694.90" y="196.75" fill="#ebdbb2" stroke="#ebdbb2">.</text>
 <text x="715.42" y="196.75" fill="#ebdbb2" stroke="#ebdbb2">i</text>
 <text x="735.94" y="196.75" fill="#ebdbb2" stroke="#ebdbb2">have</text>
 <text x="787.24" y="196.75" fill="#ebdbb2" stroke="#ebdbb2">one</text>
@@ -111,15 +112,16 @@ text.bold{stroke-width:.9px}
 <text x="376.84" y="246.75" fill="#ebdbb2" stroke="#ebdbb2">else</text>
 <text x="428.14" y="246.75" fill="#ebdbb2" stroke="#ebdbb2">goes</text>
 <text x="479.44" y="246.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
-<text x="510.22" y="246.75" fill="#ebdbb2" stroke="#ebdbb2">small</text>
-<text x="571.78" y="246.75" fill="#ebdbb2" stroke="#ebdbb2">local</text>
-<text x="633.34" y="246.75" fill="#ebdbb2" stroke="#ebdbb2">models</text>
-<text x="705.16" y="246.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
-<text x="756.46" y="246.75" fill="#ebdbb2" stroke="#ebdbb2">i</text>
-<text x="776.98" y="246.75" fill="#ebdbb2" stroke="#ebdbb2">own</text>
-<text x="818.02" y="246.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
-<text x="28.00" y="271.75" fill="#ebdbb2" stroke="#ebdbb2">tune</text>
-<text x="79.30" y="271.75" fill="#ebdbb2" stroke="#ebdbb2">myself.</text>
+<text x="510.22" y="246.75" fill="#fabd2f" stroke="#fabd2f" class="bold">small</text>
+<text x="571.78" y="246.75" fill="#fabd2f" stroke="#fabd2f" class="bold">local</text>
+<text x="633.34" y="246.75" fill="#fabd2f" stroke="#fabd2f" class="bold">models</text>
+<text x="705.16" y="246.75" fill="#fabd2f" stroke="#fabd2f" class="bold">that</text>
+<text x="756.46" y="246.75" fill="#fabd2f" stroke="#fabd2f" class="bold">i</text>
+<text x="776.98" y="246.75" fill="#fabd2f" stroke="#fabd2f" class="bold">own</text>
+<text x="818.02" y="246.75" fill="#fabd2f" stroke="#fabd2f" class="bold">and</text>
+<text x="28.00" y="271.75" fill="#fabd2f" stroke="#fabd2f" class="bold">tune</text>
+<text x="79.30" y="271.75" fill="#fabd2f" stroke="#fabd2f" class="bold">myself</text>
+<text x="140.86" y="271.75" fill="#ebdbb2" stroke="#ebdbb2">.</text>
 <text x="161.38" y="271.75" fill="#ebdbb2" stroke="#ebdbb2">sometimes</text>
 <text x="263.98" y="271.75" fill="#ebdbb2" stroke="#ebdbb2">i</text>
 <text x="284.50" y="271.75" fill="#ebdbb2" stroke="#ebdbb2">have</text>
@@ -146,16 +148,17 @@ text.bold{stroke-width:.9px}
 <text x="633.34" y="296.75" fill="#ebdbb2" stroke="#ebdbb2">a</text>
 <text x="653.86" y="296.75" fill="#ebdbb2" stroke="#ebdbb2">bunch</text>
 <text x="715.42" y="296.75" fill="#ebdbb2" stroke="#ebdbb2">of</text>
-<text x="746.20" y="296.75" fill="#ebdbb2" stroke="#ebdbb2">small</text>
-<text x="807.76" y="296.75" fill="#ebdbb2" stroke="#ebdbb2">models</text>
-<text x="28.00" y="321.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
-<text x="79.30" y="321.75" fill="#ebdbb2" stroke="#ebdbb2">are</text>
-<text x="120.34" y="321.75" fill="#ebdbb2" stroke="#ebdbb2">really</text>
-<text x="192.16" y="321.75" fill="#ebdbb2" stroke="#ebdbb2">good</text>
-<text x="243.46" y="321.75" fill="#ebdbb2" stroke="#ebdbb2">at</text>
-<text x="274.24" y="321.75" fill="#ebdbb2" stroke="#ebdbb2">their</text>
-<text x="335.80" y="321.75" fill="#ebdbb2" stroke="#ebdbb2">one</text>
-<text x="376.84" y="321.75" fill="#ebdbb2" stroke="#ebdbb2">thing,</text>
+<text x="746.20" y="296.75" fill="#fabd2f" stroke="#fabd2f" class="bold">small</text>
+<text x="807.76" y="296.75" fill="#fabd2f" stroke="#fabd2f" class="bold">models</text>
+<text x="28.00" y="321.75" fill="#fabd2f" stroke="#fabd2f" class="bold">that</text>
+<text x="79.30" y="321.75" fill="#fabd2f" stroke="#fabd2f" class="bold">are</text>
+<text x="120.34" y="321.75" fill="#fabd2f" stroke="#fabd2f" class="bold">really</text>
+<text x="192.16" y="321.75" fill="#fabd2f" stroke="#fabd2f" class="bold">good</text>
+<text x="243.46" y="321.75" fill="#fabd2f" stroke="#fabd2f" class="bold">at</text>
+<text x="274.24" y="321.75" fill="#fabd2f" stroke="#fabd2f" class="bold">their</text>
+<text x="335.80" y="321.75" fill="#fabd2f" stroke="#fabd2f" class="bold">one</text>
+<text x="376.84" y="321.75" fill="#fabd2f" stroke="#fabd2f" class="bold">thing</text>
+<text x="428.14" y="321.75" fill="#ebdbb2" stroke="#ebdbb2">,</text>
 <text x="448.66" y="321.75" fill="#ebdbb2" stroke="#ebdbb2">instead</text>
 <text x="530.74" y="321.75" fill="#ebdbb2" stroke="#ebdbb2">of</text>
 <text x="561.52" y="321.75" fill="#ebdbb2" stroke="#ebdbb2">relying</text>
@@ -173,179 +176,176 @@ text.bold{stroke-width:.9px}
 <text x="407.62" y="346.75" fill="#ebdbb2" stroke="#ebdbb2">way</text>
 <text x="448.66" y="346.75" fill="#ebdbb2" stroke="#ebdbb2">cheaper</text>
 <text x="530.74" y="346.75" fill="#ebdbb2" stroke="#ebdbb2">too!</text>
-<text x="28.00" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">i&#x27;m</text>
-<text x="69.04" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">a</text>
-<text x="89.56" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">very</text>
-<text x="140.86" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">strong</text>
-<text x="212.68" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">believer</text>
-<text x="305.02" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">in</text>
-<text x="335.80" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">the</text>
-<text x="376.84" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">interdisciplinary</text>
-<text x="561.52" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">applications</text>
-<text x="694.90" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">of</text>
-<text x="725.68" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">computer</text>
-<text x="28.00" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">science.</text>
-<text x="120.34" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">i</text>
-<text x="140.86" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">think</text>
-<text x="202.42" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">it&#x27;s</text>
-<text x="253.72" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">super</text>
-<text x="315.28" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">important</text>
-<text x="417.88" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
-<text x="448.66" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">get</text>
-<text x="489.70" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">people</text>
-<text x="561.52" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">from</text>
-<text x="612.82" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">many</text>
-<text x="664.12" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">different</text>
-<text x="766.72" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">academic</text>
-<text x="859.06" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
-<text x="28.00" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">life</text>
-<text x="79.30" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">backgrounds</text>
-<text x="202.42" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
-<text x="233.20" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">participate</text>
-<text x="356.32" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">in</text>
-<text x="387.10" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">tech</text>
-<text x="438.40" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
-<text x="479.44" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">give</text>
-<text x="530.74" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">their</text>
-<text x="592.30" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">input</text>
-<text x="653.86" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
-<text x="694.90" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">put</text>
-<text x="735.94" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">in</text>
-<text x="766.72" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">their</text>
-<text x="28.00" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">creativity.</text>
-<text x="151.12" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">at</text>
-<text x="181.90" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">the</text>
-<text x="222.94" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">makerspace</text>
-<text x="335.80" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">i</text>
-<text x="356.32" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">work</text>
-<text x="407.62" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">at,</text>
-<text x="448.66" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">i</text>
-<text x="469.18" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">try</text>
-<text x="510.22" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">really</text>
-<text x="582.04" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">hard</text>
-<text x="633.34" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
-<text x="664.12" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">have</text>
-<text x="715.42" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">a</text>
-<text x="735.94" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">bunch</text>
-<text x="797.50" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">of</text>
-<text x="28.00" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">multidisciplinary</text>
-<text x="212.68" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">workshops</text>
-<text x="315.28" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
-<text x="356.32" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">talks</text>
-<text x="417.88" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
-<text x="458.92" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">have</text>
-<text x="510.22" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">people</text>
-<text x="582.04" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">get</text>
-<text x="623.08" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">involved</text>
-<text x="715.42" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">in</text>
-<text x="746.20" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">tech</text>
-<text x="797.50" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">from</text>
-<text x="848.80" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">many</text>
-<text x="28.00" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">different</text>
-<text x="130.60" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">majors</text>
-<text x="202.42" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
-<text x="243.46" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">colleges.</text>
-<text x="346.06" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">i</text>
-<text x="366.58" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">believe</text>
-<text x="448.66" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
-<text x="499.96" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">as</text>
-<text x="530.74" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">a</text>
-<text x="551.26" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">makerspace</text>
-<text x="664.12" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">we</text>
-<text x="694.90" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">shouldn&#x27;t</text>
-<text x="797.50" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">try</text>
-<text x="838.54" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
-<text x="28.00" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">compete</text>
-<text x="110.08" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">with</text>
-<text x="161.38" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">the</text>
-<text x="202.42" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">tech</text>
-<text x="253.72" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">focused</text>
-<text x="335.80" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">universities</text>
-<text x="469.18" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
-<text x="520.48" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">spend</text>
-<text x="582.04" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">billions</text>
-<text x="674.38" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
-<text x="715.42" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">billions</text>
-<text x="807.76" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">of</text>
-<text x="28.00" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">dollars</text>
-<text x="110.08" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">on</text>
-<text x="140.86" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">their</text>
-<text x="202.42" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">makerspaces</text>
-<text x="325.54" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">because</text>
-<text x="407.62" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">we</text>
-<text x="438.40" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">just</text>
-<text x="489.70" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">don&#x27;t</text>
-<text x="551.26" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">have</text>
-<text x="602.56" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
-<text x="653.86" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">ability,</text>
-<text x="746.20" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">but</text>
-<text x="787.24" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
-<text x="838.54" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">we</text>
-<text x="28.00" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">should</text>
-<text x="99.82" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">be</text>
-<text x="130.60" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">focusing</text>
-<text x="222.94" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">on</text>
-<text x="253.72" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">the</text>
-<text x="294.76" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">fact</text>
-<text x="346.06" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
-<text x="397.36" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">we</text>
-<text x="428.14" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">are</text>
-<text x="469.18" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">a</text>
-<text x="489.70" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">really</text>
-<text x="561.52" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">good</text>
-<text x="612.82" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">public</text>
-<text x="684.64" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">school</text>
-<text x="756.46" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
-<text x="807.76" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">has</text>
-<text x="848.80" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">a</text>
-<text x="28.00" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">lot</text>
-<text x="69.04" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">of</text>
-<text x="99.82" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">really</text>
-<text x="171.64" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">good</text>
-<text x="222.94" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">programs</text>
-<text x="315.28" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">in</text>
-<text x="346.06" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">all</text>
-<text x="387.10" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">kinds</text>
-<text x="448.66" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">of</text>
-<text x="479.44" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">fields.</text>
-<text x="561.52" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">i</text>
-<text x="582.04" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">want</text>
-<text x="633.34" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
-<text x="664.12" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">hone</text>
-<text x="715.42" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">in</text>
-<text x="746.20" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">on</text>
-<text x="776.98" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
-<text x="828.28" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
-<text x="28.00" y="646.75" fill="#ebdbb2" stroke="#ebdbb2">really</text>
-<text x="99.82" y="646.75" fill="#ebdbb2" stroke="#ebdbb2">use</text>
-<text x="140.86" y="646.75" fill="#ebdbb2" stroke="#ebdbb2">it</text>
-<text x="171.64" y="646.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
-<text x="202.42" y="646.75" fill="#ebdbb2" stroke="#ebdbb2">our</text>
-<text x="243.46" y="646.75" fill="#ebdbb2" stroke="#ebdbb2">advantage.</text>
-<text x="28.00" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
-<text x="69.04" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">honestly,</text>
-<text x="171.64" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">if</text>
-<text x="202.42" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">you&#x27;re</text>
-<text x="274.24" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">scared</text>
-<text x="346.06" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">about</text>
-<text x="407.62" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">AI</text>
-<text x="438.40" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
-<text x="479.44" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">the</text>
-<text x="520.48" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">job</text>
-<text x="561.52" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">market,</text>
-<text x="643.60" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">the</text>
-<text x="684.64" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">market</text>
-<text x="756.46" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">is</text>
-<text x="787.24" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">way</text>
-<text x="828.28" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">bigger</text>
-<text x="28.00" y="721.75" fill="#ebdbb2" stroke="#ebdbb2">than</text>
-<text x="79.30" y="721.75" fill="#ebdbb2" stroke="#ebdbb2">the</text>
-<text x="120.34" y="721.75" fill="#ebdbb2" stroke="#ebdbb2">standard</text>
-<text x="212.68" y="721.75" fill="#ebdbb2" stroke="#ebdbb2">tech</text>
-<text x="263.98" y="721.75" fill="#ebdbb2" stroke="#ebdbb2">stuff.</text>
-<text x="335.80" y="721.75" fill="#ebdbb2" stroke="#ebdbb2">think</text>
-<text x="397.36" y="721.75" fill="#ebdbb2" stroke="#ebdbb2">outside</text>
-<text x="479.44" y="721.75" fill="#ebdbb2" stroke="#ebdbb2">it.</text>
+<text x="28.00" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">the</text>
+<text x="69.04" y="396.75" fill="#fabd2f" stroke="#fabd2f" class="bold">interdisciplinary</text>
+<text x="253.72" y="396.75" fill="#fabd2f" stroke="#fabd2f" class="bold">side</text>
+<text x="305.02" y="396.75" fill="#fabd2f" stroke="#fabd2f" class="bold">of</text>
+<text x="335.80" y="396.75" fill="#fabd2f" stroke="#fabd2f" class="bold">computer</text>
+<text x="428.14" y="396.75" fill="#fabd2f" stroke="#fabd2f" class="bold">science</text>
+<text x="510.22" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">is</text>
+<text x="541.00" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">a</text>
+<text x="561.52" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">big</text>
+<text x="602.56" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">deal</text>
+<text x="653.86" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
+<text x="684.64" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">me.</text>
+<text x="725.68" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">i</text>
+<text x="746.20" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">think</text>
+<text x="807.76" y="396.75" fill="#ebdbb2" stroke="#ebdbb2">it&#x27;s</text>
+<text x="28.00" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">super</text>
+<text x="89.56" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">important</text>
+<text x="192.16" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
+<text x="222.94" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">get</text>
+<text x="263.98" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">people</text>
+<text x="335.80" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">from</text>
+<text x="387.10" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">many</text>
+<text x="438.40" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">different</text>
+<text x="541.00" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">academic</text>
+<text x="633.34" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
+<text x="674.38" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">life</text>
+<text x="725.68" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">backgrounds</text>
+<text x="848.80" y="421.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
+<text x="28.00" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">participate</text>
+<text x="151.12" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">in</text>
+<text x="181.90" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">tech</text>
+<text x="233.20" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
+<text x="274.24" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">give</text>
+<text x="325.54" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">their</text>
+<text x="387.10" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">input</text>
+<text x="448.66" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
+<text x="489.70" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">put</text>
+<text x="530.74" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">in</text>
+<text x="561.52" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">their</text>
+<text x="623.08" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">creativity.</text>
+<text x="746.20" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">at</text>
+<text x="776.98" y="446.75" fill="#ebdbb2" stroke="#ebdbb2">the</text>
+<text x="28.00" y="471.75" fill="#fabd2f" stroke="#fabd2f" class="bold">makerspace</text>
+<text x="140.86" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">i</text>
+<text x="161.38" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">work</text>
+<text x="212.68" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">at,</text>
+<text x="253.72" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">i</text>
+<text x="274.24" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">try</text>
+<text x="315.28" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">really</text>
+<text x="387.10" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">hard</text>
+<text x="438.40" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
+<text x="469.18" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">have</text>
+<text x="520.48" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">a</text>
+<text x="541.00" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">bunch</text>
+<text x="602.56" y="471.75" fill="#ebdbb2" stroke="#ebdbb2">of</text>
+<text x="633.34" y="471.75" fill="#fabd2f" stroke="#fabd2f" class="bold">multidisciplinary</text>
+<text x="28.00" y="496.75" fill="#fabd2f" stroke="#fabd2f" class="bold">workshops</text>
+<text x="130.60" y="496.75" fill="#fabd2f" stroke="#fabd2f" class="bold">and</text>
+<text x="171.64" y="496.75" fill="#fabd2f" stroke="#fabd2f" class="bold">talks</text>
+<text x="233.20" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
+<text x="274.24" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">have</text>
+<text x="325.54" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">people</text>
+<text x="397.36" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">get</text>
+<text x="438.40" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">involved</text>
+<text x="530.74" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">in</text>
+<text x="561.52" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">tech</text>
+<text x="612.82" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">from</text>
+<text x="664.12" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">many</text>
+<text x="715.42" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">different</text>
+<text x="818.02" y="496.75" fill="#ebdbb2" stroke="#ebdbb2">majors</text>
+<text x="28.00" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
+<text x="69.04" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">colleges.</text>
+<text x="171.64" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">i</text>
+<text x="192.16" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">believe</text>
+<text x="274.24" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
+<text x="325.54" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">as</text>
+<text x="356.32" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">a</text>
+<text x="376.84" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">makerspace</text>
+<text x="489.70" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">we</text>
+<text x="520.48" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">shouldn&#x27;t</text>
+<text x="623.08" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">try</text>
+<text x="664.12" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
+<text x="694.90" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">compete</text>
+<text x="776.98" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">with</text>
+<text x="828.28" y="521.75" fill="#ebdbb2" stroke="#ebdbb2">the</text>
+<text x="28.00" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">tech</text>
+<text x="79.30" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">focused</text>
+<text x="161.38" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">universities</text>
+<text x="294.76" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
+<text x="346.06" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">spend</text>
+<text x="407.62" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">billions</text>
+<text x="499.96" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
+<text x="541.00" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">billions</text>
+<text x="633.34" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">of</text>
+<text x="664.12" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">dollars</text>
+<text x="746.20" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">on</text>
+<text x="776.98" y="546.75" fill="#ebdbb2" stroke="#ebdbb2">their</text>
+<text x="28.00" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">makerspaces</text>
+<text x="151.12" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">because</text>
+<text x="233.20" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">we</text>
+<text x="263.98" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">just</text>
+<text x="315.28" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">don&#x27;t</text>
+<text x="376.84" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">have</text>
+<text x="428.14" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
+<text x="479.44" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">ability,</text>
+<text x="571.78" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">but</text>
+<text x="612.82" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
+<text x="664.12" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">we</text>
+<text x="694.90" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">should</text>
+<text x="766.72" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">be</text>
+<text x="797.50" y="571.75" fill="#ebdbb2" stroke="#ebdbb2">focusing</text>
+<text x="28.00" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">on</text>
+<text x="58.78" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">the</text>
+<text x="99.82" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">fact</text>
+<text x="151.12" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
+<text x="202.42" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">we</text>
+<text x="233.20" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">are</text>
+<text x="274.24" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">a</text>
+<text x="294.76" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">really</text>
+<text x="366.58" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">good</text>
+<text x="417.88" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">public</text>
+<text x="489.70" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">school</text>
+<text x="561.52" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
+<text x="612.82" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">has</text>
+<text x="653.86" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">a</text>
+<text x="674.38" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">lot</text>
+<text x="715.42" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">of</text>
+<text x="746.20" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">really</text>
+<text x="818.02" y="596.75" fill="#ebdbb2" stroke="#ebdbb2">good</text>
+<text x="28.00" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">programs</text>
+<text x="120.34" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">in</text>
+<text x="151.12" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">all</text>
+<text x="192.16" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">kinds</text>
+<text x="253.72" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">of</text>
+<text x="284.50" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">fields.</text>
+<text x="366.58" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">i</text>
+<text x="387.10" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">want</text>
+<text x="438.40" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
+<text x="469.18" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">hone</text>
+<text x="520.48" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">in</text>
+<text x="551.26" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">on</text>
+<text x="582.04" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">that</text>
+<text x="633.34" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
+<text x="674.38" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">really</text>
+<text x="746.20" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">use</text>
+<text x="787.24" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">it</text>
+<text x="818.02" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">to</text>
+<text x="848.80" y="621.75" fill="#ebdbb2" stroke="#ebdbb2">our</text>
+<text x="28.00" y="646.75" fill="#ebdbb2" stroke="#ebdbb2">advantage.</text>
+<text x="28.00" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">if</text>
+<text x="58.78" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">you&#x27;re</text>
+<text x="130.60" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">scared</text>
+<text x="202.42" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">about</text>
+<text x="263.98" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">AI</text>
+<text x="294.76" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">and</text>
+<text x="335.80" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">the</text>
+<text x="376.84" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">job</text>
+<text x="417.88" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">market,</text>
+<text x="499.96" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">remember,</text>
+<text x="602.56" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">the</text>
+<text x="643.60" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">market</text>
+<text x="715.42" y="696.75" fill="#ebdbb2" stroke="#ebdbb2">is</text>
+<text x="746.20" y="696.75" fill="#fabd2f" stroke="#fabd2f" class="bold">way</text>
+<text x="787.24" y="696.75" fill="#fabd2f" stroke="#fabd2f" class="bold">bigger</text>
+<text x="28.00" y="721.75" fill="#fabd2f" stroke="#fabd2f" class="bold">than</text>
+<text x="79.30" y="721.75" fill="#fabd2f" stroke="#fabd2f" class="bold">the</text>
+<text x="120.34" y="721.75" fill="#fabd2f" stroke="#fabd2f" class="bold">standard</text>
+<text x="212.68" y="721.75" fill="#fabd2f" stroke="#fabd2f" class="bold">tech</text>
+<text x="263.98" y="721.75" fill="#fabd2f" stroke="#fabd2f" class="bold">stuff</text>
+<text x="315.28" y="721.75" fill="#ebdbb2" stroke="#ebdbb2">.</text>
 <text x="28.00" y="771.75" fill="#928374" stroke="#928374" class="bold">┌───────────────────</text>
 <text x="28.00" y="796.75" fill="#928374" stroke="#928374" class="bold">│</text>
 <text x="48.52" y="796.75" fill="#fabd2f" stroke="#fabd2f" class="bold">[ ~/projects ]</text>
