@@ -2,15 +2,18 @@
 font (embedded), her Starship prompt, a short note about her printed by `cat about.txt`, and her
 projects listed by `ls`.
 
-Usage, from the repo's root:
-    python tools/terminal_svg.py tools/3270-Regular.woff tools/LICENSE-3270.txt terminal.svg
+The terminal is cut into strips, one per project row and one each above and below them, so each
+project row can be a link: GitHub can't link part of an image. The script writes the strips to
+terminal/ and the README that stacks them.
+
+Usage: python tools/terminal_svg.py
 
 The font is IBM 3270 from https://github.com/rbanffy/3270font (release v3.0.1), under the license in
 tools/LICENSE-3270.txt.
 """
 import base64
 import html
-import sys
+from pathlib import Path
 from typing import List, Optional, Tuple
 
 # Gruvbox Dark Hard, from her Ghostty config.
@@ -26,6 +29,9 @@ FONT_SIZE = 19
 CHARACTER_WIDTH = FONT_SIZE * 1080 / 2000
 LINE_HEIGHT = 25
 PADDING = 28
+CORNER_RADIUS = 16
+PROFILE = "https://github.com/jennarbates/"
+REPO = Path(__file__).resolve().parent.parent
 COLUMNS = 92
 TEXT_COLUMNS = 84  # Where the note wraps; shorter than the window, for reading.
 
@@ -52,7 +58,7 @@ NOTE = [
 ]
 
 PROJECTS = [
-    ("Orchestration/", "how I manage all my layers of AI agents"),
+    ("Orchestration/", "how i manage all my layers of AI agents"),
     ("StratigraphyGenerator/", "drawings of trench walls turned into 3D geological models"),
     ("GoalManagement/", "a daily workbook that adapts to the day"),
     ("parlaplay/", "language games in Italian and Chinese"),
@@ -100,21 +106,55 @@ def wrapped(paragraph: str) -> List[List[Segment]]:
 
 
 def main() -> None:
-    font_path, license_path, output_path = sys.argv[1:]
+    """Write the strips to terminal/ and the README that stacks them, each project strip linked to its repo."""
     lines = prompt("~", None, "cat about.txt") + [[]]
     for paragraph in NOTE:
         lines += wrapped(paragraph) + [[]]
     lines += prompt("~/projects", None, "ls") + [[]]
+    first_project = len(lines)
     lines += [[(0, name, BLUE, True), (NAME_COLUMNS, description, FOREGROUND, False)]
-              for name, description in PROJECTS] + [[]]
-    lines += prompt("~/Orchestration", "main", "")
-    cursor_line = len(lines) - 1
+              for name, description in PROJECTS]
+    bottom_lines = [[]] + prompt("~/Orchestration", "main", "")
 
+    font = base64.b64encode((REPO / "tools" / "3270-Regular.woff").read_bytes()).decode()
+    license_text = (REPO / "tools" / "LICENSE-3270.txt").read_text(encoding="utf-8").replace("--", "- -")
+    folder = REPO / "terminal"
+    folder.mkdir(exist_ok=True)
+
+    def write(name: str, strip_lines: List[List[Segment]], top: bool, bottom: bool, cursor_line: Optional[int]) -> str:
+        """Write one strip, padded and rounded only on the terminal's outer edges, and return its path."""
+        with open(folder / name, "w", encoding="utf-8", newline="\n") as file:
+            file.write(strip(strip_lines, top, bottom, cursor_line, font, license_text))
+        return f"terminal/{name}"
+
+    # GitHub keeps the align attribute. align="left" floats each strip, so the strips stack flush instead of
+    # sitting on lines of text, which leave a gap under each one. GitHub's page styles clear the floats after.
+    rows = [f'<img src="{write("top.svg", lines[:first_project], True, False, None)}" width="100%" align="left" '
+            f'alt="{html.escape(alt_text(), quote=True)}">']
+    for (name, description), line in zip(PROJECTS, lines[first_project:]):
+        repo = name.rstrip("/")
+        image = write(f"{repo}.svg", [line], False, False, None)
+        rows.append(f'<a href="{PROFILE}{repo}"><img src="{image}" width="100%" align="left" '
+                    f'alt="{html.escape(f"{repo}: {description}", quote=True)}"></a>')
+    rows.append(f'<img src="{write("bottom.svg", bottom_lines, False, True, len(bottom_lines) - 1)}" '
+                f'width="100%" align="left" alt="">')
+    # One HTML block, so GitHub's markdown doesn't split the strips into separate paragraphs.
+    with open(REPO / "README.md", "w", encoding="utf-8", newline="\n") as file:
+        file.write("<div>\n" + "\n".join(rows) + "\n</div>\n")
+
+
+def alt_text() -> str:
+    """The note as plain text, for screen readers and anyone whose images don't load."""
+    return "My terminal, in Gruvbox colors and the IBM 3270 font. " + " ".join(NOTE).replace("*", "")
+
+
+def strip(lines: List[List[Segment]], top: bool, bottom: bool, cursor_line: Optional[int], font: str,
+          license_text: str) -> str:
+    """One strip of the terminal as SVG. Only the terminal's top and bottom edges get padding and round corners,
+    so stacked strips meet without a seam."""
     width = round(PADDING * 2 + COLUMNS * CHARACTER_WIDTH)
-    height = PADDING * 2 + len(lines) * LINE_HEIGHT
-    font = base64.b64encode(open(font_path, "rb").read()).decode()
-    license_text = open(license_path, encoding="utf-8").read().replace("--", "- -")
-
+    top_padding = PADDING if top else 0
+    height = top_padding + len(lines) * LINE_HEIGHT + (PADDING if bottom else 0)
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
            f"<!-- The embedded font is IBM 3270 (3270-Regular), redistributed under its license:\n{license_text}\n-->",
            "<style>",
@@ -124,19 +164,25 @@ def main() -> None:
            "text.bold{stroke-width:.9px}",
            "@keyframes blink{50%{opacity:0}}.cursor{animation:blink 1.1s steps(1) infinite}",
            "</style>",
-           f'<rect width="{width}" height="{height}" rx="16" fill="{BACKGROUND}"/>']
+           f'<rect width="{width}" height="{height}" rx="{CORNER_RADIUS if top or bottom else 0}" fill="{BACKGROUND}"/>']
+    # Square off the corners on an edge that meets another strip.
+    if top and not bottom:
+        out.append(f'<rect y="{height - CORNER_RADIUS}" width="{width}" height="{CORNER_RADIUS}" fill="{BACKGROUND}"/>')
+    if bottom and not top:
+        out.append(f'<rect width="{width}" height="{CORNER_RADIUS}" fill="{BACKGROUND}"/>')
     for number, segments in enumerate(lines):
-        y = PADDING + (number + 0.75) * LINE_HEIGHT
+        y = top_padding + (number + 0.75) * LINE_HEIGHT
         for column, text, color, bold in segments:
             x = PADDING + column * CHARACTER_WIDTH
             css_class = ' class="bold"' if bold else ""
             out.append(f'<text x="{x:.2f}" y="{y:.2f}" fill="{color}" stroke="{color}"{css_class}>{html.escape(text)}</text>')
-    cursor_x = PADDING + 4 * CHARACTER_WIDTH
-    cursor_y = PADDING + cursor_line * LINE_HEIGHT + 3
-    out.append(f'<rect class="cursor" x="{cursor_x:.2f}" y="{cursor_y}" width="{CHARACTER_WIDTH:.2f}" '
-               f'height="{LINE_HEIGHT - 4}" fill="{FOREGROUND}"/>')
+    if cursor_line is not None:
+        cursor_x = PADDING + 4 * CHARACTER_WIDTH
+        cursor_y = top_padding + cursor_line * LINE_HEIGHT + 3
+        out.append(f'<rect class="cursor" x="{cursor_x:.2f}" y="{cursor_y}" width="{CHARACTER_WIDTH:.2f}" '
+                   f'height="{LINE_HEIGHT - 4}" fill="{FOREGROUND}"/>')
     out.append("</svg>")
-    open(output_path, "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
+    return "\n".join(out) + "\n"
 
 
 main()
