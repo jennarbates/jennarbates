@@ -65,6 +65,8 @@ PROJECTS = [
     ("Presentations/", "slide decks"),
     ("dotfiles/", "this terminal: Ghostty, Starship, Neovim, Gruvbox, IBM 3270"),
 ]
+# Visitors get a 404 from a private repository, so these rows aren't links.
+PRIVATE_REPOS = {"Orchestration", "GoalManagement", "Presentations"}
 NAME_COLUMNS = 25  # Where the descriptions start, past the longest folder name.
 
 # A line is a list of (column, text, color, bold).
@@ -134,8 +136,9 @@ def main() -> None:
     for (name, description), line in zip(PROJECTS, lines[first_project:]):
         repo = name.rstrip("/")
         image = write(f"{repo}.svg", [line], False, False, None)
-        rows.append(f'<a href="{PROFILE}{repo}"><img src="{image}" width="100%" align="left" '
-                    f'alt="{html.escape(f"{repo}: {description}", quote=True)}"></a>')
+        row = (f'<img src="{image}" width="100%" align="left" '
+               f'alt="{html.escape(f"{repo}: {description}", quote=True)}">')
+        rows.append(row if repo in PRIVATE_REPOS else f'<a href="{PROFILE}{repo}">{row}</a>')
     rows.append(f'<img src="{write("bottom.svg", bottom_lines, False, True, len(bottom_lines) - 1)}" '
                 f'width="100%" align="left" alt="">')
     # One HTML block, so GitHub's markdown doesn't split the strips into separate paragraphs.
