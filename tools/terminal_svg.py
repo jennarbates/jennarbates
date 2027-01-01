@@ -49,7 +49,7 @@ NOTE = [
     "tech and give their input and put in their creativity. at the *makerspace* i work at, i try really "
     "hard to have a bunch of *multidisciplinary workshops and talks* and have people get involved in tech "
     "from many different majors and colleges. i believe that as a makerspace we shouldn't try to compete "
-    "with the tech focused universities that spend billions and billions of dollars on their makerspaces "
+    "with the tech focused universities that spend millions of dollars on their makerspaces "
     "because we just don't have that ability, but that we should be focusing on the fact that we are a "
     "really good public school that has a lot of really good programs in all kinds of fields. i want to "
     "hone in on that and really use it to our advantage.",
